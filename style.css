@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*\ESTILOS GERAIS DA PAGINA*/
+body{
+    font-family:'Segoe UI', Arial, Helvetica, sans-serif;
+    background-color: #444fee;
+    color:#333333;
+    line-height: 1.6;
+}
+/*Cabeçalho HEADER)*/
+    header {
+     background-color: #ffffff;
+    padding: 30px 20px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+/* LOGO */
+.logo {
+    justify-self: end;
+    width: 120px;
+    height: auto;
+    margin-right: 80px;
+}
+
+/*NAVEGAÇÃO*/
+
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+nav a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: all 0.3 ease-in-out;
+}
+
+nav a:hover{
+    background-color: #8a88ff;
+    color:rgb(0, 0, 0) ;
+    transform: translate(-10px);
+}
+
+/*CONTEUDO PRINCIPAL*/
+
+    main {
+        max-width: 950px;
+        margin: 50px auto;
+        padding:0 35px;
+    }
+
+     /*ARTIGO SECOES*/
+
+     article, section{
+        background-color: #ffffff;
+        padding: 30px;
+        border-radius: 17px;
+        margin-bottom: 20px;
+     }
+
+     article h2,h3 {
+        color: rgb(0, 0, 0);
+        margin-bottom: 18px;
+     }
+
+     
+
+     /*LISTAS E OUTRAS NOTICIAS*/
+
+     section ul li{
+        padding: 12px 0;
+        border-bottom: 2px solid color (srgb rgba(207,207, 207));
+     }
+
+     section ul li:last-child {
+        border-bottom: none;
+     }
+
+     /*rodapé*/
+
+     footer {
+        background-color: #ffffff;
+        color: #000000;
+        text-align: center;
+        padding: 40px 30px;
+        margin-top: 60px;
+    
+     }
+
+     footer hr{
+        border: none;
+        text-decoration: none;
+        text-align: 30px;
+     }
+
+     footer a {
+        color:rgb(0, 0, 0);
+        text-decoration: none;
+        font-weight: bold;
+     }
+
+     footer a :hover{
+        text-decoration: underline;
+     }
+
+     /* ENVIAR EMAIL */
+
+.contact-nav {
+    margin-top: 15px;
+}
+
+.contact-nav a {
+    display: inline-block;
+    background-color: #8a88ff;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.2s ease-in-out;
+}
+
+/* HOVER */
+.contact-nav a:hover {
+    background-color: #6f6dff;
+}
+
+.contact-nav a:active {
+    transform: scale(0.95);
+   
+}
+.contact-nav a:focus {
+    outline: 2px solid #000;
+}
+
+.creditos {
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.7;
+}
